@@ -4,6 +4,10 @@ All notable changes to OpenList are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [1.2.1] - 2026-12-01
+
 ### Fixed (popup clipped, 2026-12-01)
 
 - The toolbar popup was about 130 px wide, so the list box and the From and Copy as selects were clipped. Cause: v1.2.0 changed `.popup` from `width: 450px` to `min(450px, 100vw)`. Chrome sizes the toolbar popup from its content, so `100vw` collapses it. Every e2e test opened the popup in a tab, where `100vw` is the full window, so no test saw it.

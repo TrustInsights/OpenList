@@ -1,4 +1,4 @@
-# Release checklist (version 1.2.0)
+# Release checklist (version 1.2.1)
 
 Items marked OWNER need you. An agent cannot do them.
 
@@ -14,7 +14,7 @@ Items marked OWNER need you. An agent cannot do them.
 
 ## Build the package
 
-- [ ] `pnpm package` builds the extension and writes output/artifacts/openlist-1.2.0.zip. The script checks the version, the manifest, and the service worker.
+- [ ] `pnpm package` builds the extension and writes output/artifacts/openlist-1.2.1.zip. The script checks the version, the manifest, and the service worker.
 
 ## Upload (OWNER only)
 
@@ -26,6 +26,6 @@ The Chrome Web Store Developer Dashboard asks you to accept the developer agreem
 
 ## After publishing
 
-- [ ] Tag `v1.2.0` and create a GitHub release with the zip attached.
+- [ ] Tag `v1.2.1` and create a GitHub release with the zip attached.
 - [ ] Install the published version in a clean Chrome profile. Check the popup, the shortcut, and the clipboard button.
 - [ ] Update the store link in README.md if the address changes.

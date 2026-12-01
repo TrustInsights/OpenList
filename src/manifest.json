@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "OpenList",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Open a list of URLs as tabs, or copy your open tabs as Markdown, CSV, JSON, and more. Updated by TrustInsights.ai.",
   "permissions": ["contextMenus", "storage", "tabs", "offscreen"],
   "optional_permissions": ["clipboardRead", "clipboardWrite"],
