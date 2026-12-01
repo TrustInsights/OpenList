@@ -23,9 +23,17 @@ body {
   background-color: var(--bg);
 }
 
+/* A fixed width. Chrome sizes the toolbar popup from its content, so a width in vw collapses it. */
 .popup {
-  width: min(450px, 100vw);
+  width: 450px;
   padding: 12px;
+}
+
+/* Reflow in a tab narrower than the popup (zoom). The lower bound keeps the toolbar popup out. */
+@media (min-width: 300px) and (max-width: 449px) {
+  .popup {
+    width: auto;
+  }
 }
 
 h1 {

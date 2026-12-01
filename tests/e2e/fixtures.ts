@@ -35,6 +35,8 @@ interface Fixtures {
    * cannot click the Chrome prompt.
    */
   grantClipboard: boolean;
+  /** True opens a visible browser window. Chrome opens the toolbar popup only in a visible window. */
+  showWindow: boolean;
   /** Collects console and page errors and fails the test when any appears. */
   errorGuard: undefined;
   extensionId: string;
@@ -75,8 +77,9 @@ async function grantedBuild(profile: string): Promise<string> {
 /** Playwright test with the extension loaded in real Chromium, plus the helpers above. */
 export const test = base.extend<Fixtures>({
   grantClipboard: [false, { option: true }],
+  showWindow: [false, { option: true }],
 
-  context: async ({ grantClipboard }, use): Promise<void> => {
+  context: async ({ grantClipboard, showWindow }, use): Promise<void> => {
     await mkdir(PROFILE_ROOT, { recursive: true });
     const profile = await mkdtemp(path.join(PROFILE_ROOT, 'profile-'));
     const extension = grantClipboard ? await grantedBuild(profile) : EXTENSION_PATH;
@@ -84,8 +87,12 @@ export const test = base.extend<Fixtures>({
       path.join(profile, 'data'),
       {
         channel: 'chromium',
-        headless: true,
-        args: [`--disable-extensions-except=${extension}`, `--load-extension=${extension}`],
+        headless: !showWindow,
+        args: [
+          '--remote-debugging-port=0',
+          `--disable-extensions-except=${extension}`,
+          `--load-extension=${extension}`,
+        ],
       }
     );
     await use(context);

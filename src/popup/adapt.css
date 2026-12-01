@@ -1,5 +1,5 @@
 /* Popup adaptations: narrow width, reduced motion, and forced colors. Loaded after main.css and panels.css. */
-@media (max-width: 360px) {
+@media (min-width: 300px) and (max-width: 360px) {
   .list-area {
     grid-template-columns: 1fr;
     grid-template-areas:

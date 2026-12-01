@@ -4,7 +4,11 @@ All notable changes to OpenList are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
-Nothing yet.
+### Fixed (popup clipped, 2026-12-01)
+
+- The toolbar popup was about 130 px wide, so the list box and the From and Copy as selects were clipped. Cause: v1.2.0 changed `.popup` from `width: 450px` to `min(450px, 100vw)`. Chrome sizes the toolbar popup from its content, so `100vw` collapses it. Every e2e test opened the popup in a tab, where `100vw` is the full window, so no test saw it.
+- `.popup` is now `width: 450px`. A tab between 300 and 449 px wide still reflows (WCAG 1.4.10). The 360 px stacking rule in `adapt.css` has the same 300 px lower bound.
+- Test: `tests/e2e/real-popup.spec.ts` opens the real toolbar popup with `chrome.action.openPopup()` in a visible window (fixture option `showWindow`) and measures it over the DevTools port. It fails on the old CSS (340 px) and passes now.
 
 ## [1.2.0] - 2026-11-17
 
