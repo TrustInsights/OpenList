@@ -80,6 +80,7 @@ Click **Turn on clipboard detection** once. Chrome asks you to allow reading and
 
 ## History
 
+* v1.2.2: shorten the store description
 * v1.2.1: fix the toolbar popup width
 * v1.2.0: single-list popup and copy
   - One list with two actions: Open and Copy

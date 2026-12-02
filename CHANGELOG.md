@@ -4,12 +4,16 @@ All notable changes to OpenList are listed here. The format follows [Keep a Chan
 
 ## [Unreleased]
 
+Nothing yet.
+
+## [1.2.2] - 2026-12-02
+
 ### Fixed (store rejection, 2026-12-02)
 
 - The Chrome Web Store rejected draft 1.2.1 for excessive keywords (reference "Yellow Argon", 2026-12-01). The listed phrases were the paste-format list and the ten copy-format names in the store description.
 - Root cause: the description, the manifest summary, the single-purpose text, and the screenshot captions each listed format names.
 - Fix: those texts now describe the benefit and do not list format names. `tests/unit/store-metadata.test.ts` fails if any of them lists more than two format names on one line.
-- Resubmission needs a new version number. The owner decides the number.
+- Version raised to 1.2.2 for the resubmission.
 
 ## [1.2.1] - 2026-12-01
 

@@ -2,7 +2,7 @@
 
 Standard: WCAG 2.1 level AA.
 Date of the pass: 2026-11-16.
-Build: OpenList 1.2.1 (`dist/` built from this tree). The VoiceOver and Windows items were not run on any build. The agent checks ran on 1.2.0 and again on 1.2.1 on 2026-12-01. All pass.
+Build: OpenList 1.2.2 (`dist/` built from this tree). The VoiceOver and Windows items were not run on any build. The agent checks ran on 1.2.0 and again on 1.2.1 on 2026-12-01. All pass.
 
 ## Status
 
