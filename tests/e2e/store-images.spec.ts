@@ -124,13 +124,13 @@ test.describe('Store images', () => {
         [
           pictureOpen,
           'Open a whole list of links in one click',
-          'Paste URLs, Markdown, HTML, CSV, or JSON. OpenList finds the addresses.',
+          'Paste text from almost any source. OpenList finds the addresses.',
           { file: 'screenshot-1-open-list.png', width: 1280, height: 800 },
         ],
         [
           pictureCopy,
           'Copy your tabs in the format you need',
-          'Markdown, CSV, JSON, HTML, and more, from one list.',
+          'Ten layouts, from a plain list to a table, from one list.',
           { file: 'screenshot-2-copy-tabs.png', width: 1280, height: 800 },
         ],
         [

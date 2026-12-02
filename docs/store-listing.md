@@ -9,7 +9,7 @@ The store summary comes from the manifest description ("Summary from package"). 
 | Field | Current | Proposed |
 |-------|---------|----------|
 | Title | OpenList (from package) | No change |
-| Summary (from package, max 132) | Manage and open lists of URLs. Select URLs in any webpage or paste them to open in new tabs. Updated by TrustInsights.ai. | Open a list of URLs as tabs, or copy your open tabs as Markdown, CSV, JSON, and more. Updated by TrustInsights.ai. (114 characters) |
+| Summary (from package, max 132) | Manage and open lists of URLs. Select URLs in any webpage or paste them to open in new tabs. Updated by TrustInsights.ai. | Open a list of URLs as tabs, or copy your open tabs as a clean list in the format you need. Updated by TrustInsights.ai. |
 | Description (max 16,000) | 200 characters, credits Chris Dzombak | The text below (4537 characters). It follows the layout of the Figured listing: story line, overview, key features, how it works, permissions, open source. |
 | Category | Functionality & UI | No change |
 | Language | English (United States) | No change |
@@ -29,9 +29,9 @@ Everything happens inside your browser. OpenList makes no network requests of it
 
 Key Features
 📋 One List, Two Jobs: Open the URLs in the list as tabs, or copy them. Delete the lines you do not want first, and both buttons follow your edits.
-🔗 Paste Anything: Paste plain lines, Markdown, HTML, CSV, JSON, or BBCode. OpenList finds the web addresses. Lines that are not addresses become Google searches, and bare domains like example.com just work.
+🔗 Paste Anything: Paste text from almost any source. OpenList finds the web addresses in it. Lines that are not addresses become Google searches, and bare domains like example.com just work.
 🧠 Smart Defaults: The list starts with the tabs you highlighted, or a list of URLs you just copied, or your whole window. Your last copy format is remembered. A control you change is never changed back for you.
-📝 Ten Copy Formats: URL, Title, Title & URL, Markdown, BBCode, HTML, Link, CSV, JSON, and HTML table. Titles are escaped correctly in every format, and CSV cells that start like a spreadsheet formula are made safe. A one-line example shows what you will get before you copy.
+📝 Ten Copy Formats: Choose the layout that fits your document, from a plain list to a table. Titles are escaped correctly in every format, and CSV cells that start like a spreadsheet formula are made safe. A one-line example shows what you will get before you copy.
 🪟 Pick Your Scope: Selected tabs, this tab, this window, or all windows. With all windows, a blank line separates the windows.
 ⌨️ Copy Without the Popup: Press Alt+Shift+C, or use the toolbar icon's right-click menu, to copy this window's tabs in your remembered format. The first time, open the popup and click "Turn on clipboard detection" once so Chrome can ask for the clipboard permission. You can change the shortcut at chrome://extensions/shortcuts.
 🖱️ Right-Click to Open: Select URLs on any web page, right-click, and choose "Open selected URLs in new tabs".
@@ -59,7 +59,7 @@ OpenList is free software under the MIT License. Source code, help, and ideas: h
 
 | Field | Current | Proposed |
 |-------|---------|----------|
-| Single purpose | Manage and open lists of URLs. Select URLs in any webpage or paste them to open in new tabs | Open a list of URLs as browser tabs, and copy the titles and URLs of open tabs to the clipboard in formats such as Markdown, CSV, and JSON. Both jobs work on one list of URLs. |
+| Single purpose | Manage and open lists of URLs. Select URLs in any webpage or paste them to open in new tabs | Open a list of URLs as browser tabs, and copy the titles and URLs of open tabs to the clipboard in the layout you choose. Both jobs work on one list of URLs. |
 | contextMenus | To have the extension available in the context menu. | Adds the right-click item "Open selected URLs in new tabs" for selected text, and the toolbar-icon item "Copy this window's tabs". |
 | storage | Describes session storage for usage counters | Remembers the copy format you chose, the totals shown in the popup's Details section (tabs opened, tabs failed, success rate), the start time of the browser session, and that you dismissed the clipboard button. It stores numbers and settings only. It never stores a URL, a title, or clipboard text. |
 | tabs | To scan the list of open tabs and find their URLs. | Reads the title and address of your open tabs to fill the list, to find the title of each URL you copy, and to skip URLs that are already open. This data stays in your browser and is never sent anywhere. |
